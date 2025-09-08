@@ -1,0 +1,609 @@
+2025-09-08 13:00:27,259 - Knowledge - INFO - Redis support added with prefix knowledge:b3973f5:
+2025-09-08 13:00:27,267 - Knowledge - INFO - load persisted knowledge: begin
+2025-09-08 13:00:27,267 - Knowledge - INFO - load persisted knowledge: end
+2025-09-08 13:00:27,267 - Knowledge - INFO - load persisted docinfo: begin
+2025-09-08 13:00:27,267 - Knowledge - INFO - load persisted docinfo: end
+2025-09-08 13:00:27,566 - Knowledge - INFO - worker kw1 created with dedicated MongoDB connection (total: 1)
+2025-09-08 13:00:27,567 - Knowledge - INFO - knowledge worker kw1 start
+2025-09-08 13:00:27,567 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css from ingest queue
+2025-09-08 13:00:27,570 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css
+2025-09-08 13:00:27,571 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,571 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,571 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css
+2025-09-08 13:00:27,578 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css to ingest queue
+2025-09-08 13:00:27,578 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js from ingest queue
+2025-09-08 13:00:27,591 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js
+2025-09-08 13:00:27,591 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,592 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,592 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js
+2025-09-08 13:00:27,598 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js to ingest queue
+2025-09-08 13:00:27,599 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Home.js from ingest queue
+2025-09-08 13:00:27,610 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Home.js
+2025-09-08 13:00:27,611 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,611 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,611 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Home.js
+2025-09-08 13:00:27,617 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Home.js to ingest queue
+2025-09-08 13:00:27,618 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js from ingest queue
+2025-09-08 13:00:27,630 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js
+2025-09-08 13:00:27,630 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,631 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,631 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js
+2025-09-08 13:00:27,638 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js to ingest queue
+2025-09-08 13:00:27,638 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js from ingest queue
+2025-09-08 13:00:27,650 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js
+2025-09-08 13:00:27,650 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,650 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,650 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js
+2025-09-08 13:00:27,658 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js to ingest queue
+2025-09-08 13:00:27,658 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Scripts/reviews.js from ingest queue
+2025-09-08 13:00:27,673 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Scripts/reviews.js
+2025-09-08 13:00:27,673 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,673 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,673 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Scripts/reviews.js
+2025-09-08 13:00:27,682 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Scripts/reviews.js to ingest queue
+2025-09-08 13:00:27,682 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Doctors.css from ingest queue
+2025-09-08 13:00:27,685 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Doctors.css
+2025-09-08 13:00:27,685 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,685 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,685 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Doctors.css
+2025-09-08 13:00:27,693 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Doctors.css to ingest queue
+2025-09-08 13:00:27,693 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Reviews.css from ingest queue
+2025-09-08 13:00:27,696 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Reviews.css
+2025-09-08 13:00:27,697 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,697 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,697 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Reviews.css
+2025-09-08 13:00:27,705 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Reviews.css to ingest queue
+2025-09-08 13:00:27,706 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Navbar.css from ingest queue
+2025-09-08 13:00:27,708 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Navbar.css
+2025-09-08 13:00:27,709 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,709 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,709 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Navbar.css
+2025-09-08 13:00:27,718 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Navbar.css to ingest queue
+2025-09-08 13:00:27,718 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Hero.css from ingest queue
+2025-09-08 13:00:27,722 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Hero.css
+2025-09-08 13:00:27,722 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,723 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,723 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Hero.css
+2025-09-08 13:00:27,732 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Hero.css to ingest queue
+2025-09-08 13:00:27,732 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/About.css from ingest queue
+2025-09-08 13:00:27,736 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/About.css
+2025-09-08 13:00:27,737 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,737 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,737 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/About.css
+2025-09-08 13:00:27,748 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/About.css to ingest queue
+2025-09-08 13:00:27,748 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Info.css from ingest queue
+2025-09-08 13:00:27,753 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Info.css
+2025-09-08 13:00:27,753 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,754 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,754 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Info.css
+2025-09-08 13:00:27,767 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Info.css to ingest queue
+2025-09-08 13:00:27,767 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/AppointmentForm.css from ingest queue
+2025-09-08 13:00:27,771 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/AppointmentForm.css
+2025-09-08 13:00:27,772 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,772 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,772 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/AppointmentForm.css
+2025-09-08 13:00:27,786 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/AppointmentForm.css to ingest queue
+2025-09-08 13:00:27,786 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Footer.css from ingest queue
+2025-09-08 13:00:27,790 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Footer.css
+2025-09-08 13:00:27,790 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,791 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,791 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Footer.css
+2025-09-08 13:00:27,802 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Footer.css to ingest queue
+2025-09-08 13:00:27,802 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/BookAppointment.css from ingest queue
+2025-09-08 13:00:27,806 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/BookAppointment.css
+2025-09-08 13:00:27,806 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,806 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,806 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/BookAppointment.css
+2025-09-08 13:00:27,817 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/BookAppointment.css to ingest queue
+2025-09-08 13:00:27,817 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/LegalDocs.css from ingest queue
+2025-09-08 13:00:27,820 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/LegalDocs.css
+2025-09-08 13:00:27,821 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,821 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,821 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/LegalDocs.css
+2025-09-08 13:00:27,831 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/LegalDocs.css to ingest queue
+2025-09-08 13:00:27,831 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js from ingest queue
+2025-09-08 13:00:27,844 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js
+2025-09-08 13:00:27,845 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,845 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,845 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js
+2025-09-08 13:00:27,853 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js to ingest queue
+2025-09-08 13:00:27,853 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/AppointmentForm.js from ingest queue
+2025-09-08 13:00:27,864 - Knowledge - INFO - worker kw2 created with dedicated MongoDB connection (total: 2)
+2025-09-08 13:00:27,864 - Knowledge - INFO - knowledge worker kw2 start
+2025-09-08 13:00:27,865 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Doctors.js from ingest queue
+2025-09-08 13:00:27,869 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/AppointmentForm.js
+2025-09-08 13:00:27,870 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,870 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,870 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/AppointmentForm.js
+2025-09-08 13:00:27,878 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/AppointmentForm.js to ingest queue
+2025-09-08 13:00:27,878 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Footer.js from ingest queue
+2025-09-08 13:00:27,883 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Doctors.js
+2025-09-08 13:00:27,883 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,883 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,883 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Doctors.js
+2025-09-08 13:00:27,891 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Doctors.js to ingest queue
+2025-09-08 13:00:27,891 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Navbar.js from ingest queue
+2025-09-08 13:00:27,893 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Footer.js
+2025-09-08 13:00:27,893 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,894 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,894 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Footer.js
+2025-09-08 13:00:27,902 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Footer.js to ingest queue
+2025-09-08 13:00:27,902 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Hero.js from ingest queue
+2025-09-08 13:00:27,908 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Navbar.js
+2025-09-08 13:00:27,908 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,909 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,909 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Navbar.js
+2025-09-08 13:00:27,918 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Navbar.js to ingest queue
+2025-09-08 13:00:27,918 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/DoctorCard.js from ingest queue
+2025-09-08 13:00:27,919 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Hero.js
+2025-09-08 13:00:27,920 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,920 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,920 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Hero.js
+2025-09-08 13:00:27,929 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Hero.js to ingest queue
+2025-09-08 13:00:27,929 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Info.js from ingest queue
+2025-09-08 13:00:27,937 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/DoctorCard.js
+2025-09-08 13:00:27,938 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,938 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,938 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/DoctorCard.js
+2025-09-08 13:00:27,948 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/DoctorCard.js to ingest queue
+2025-09-08 13:00:27,948 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/About.js from ingest queue
+2025-09-08 13:00:27,948 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Info.js
+2025-09-08 13:00:27,949 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,949 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,949 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Info.js
+2025-09-08 13:00:27,959 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Info.js to ingest queue
+2025-09-08 13:00:27,959 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js from ingest queue
+2025-09-08 13:00:27,968 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/About.js
+2025-09-08 13:00:27,969 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,969 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,969 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/About.js
+2025-09-08 13:00:27,978 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js
+2025-09-08 13:00:27,979 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:27,979 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:27,979 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js
+2025-09-08 13:00:27,989 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/About.js to ingest queue
+2025-09-08 13:00:27,989 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SubscribeNewsletter.js from ingest queue
+2025-09-08 13:00:27,990 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js to ingest queue
+2025-09-08 13:00:27,990 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Reviews.js from ingest queue
+2025-09-08 13:00:28,005 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Reviews.js
+2025-09-08 13:00:28,006 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,006 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,006 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Reviews.js
+2025-09-08 13:00:28,007 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SubscribeNewsletter.js
+2025-09-08 13:00:28,016 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,016 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,016 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SubscribeNewsletter.js
+2025-09-08 13:00:28,026 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Reviews.js to ingest queue
+2025-09-08 13:00:28,026 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/BookAppointment.js from ingest queue
+2025-09-08 13:00:28,026 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SubscribeNewsletter.js to ingest queue
+2025-09-08 13:00:28,027 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SolutionStep.js from ingest queue
+2025-09-08 13:00:28,041 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/BookAppointment.js
+2025-09-08 13:00:28,042 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,042 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,042 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/BookAppointment.js
+2025-09-08 13:00:28,043 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SolutionStep.js
+2025-09-08 13:00:28,052 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,052 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,052 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SolutionStep.js
+2025-09-08 13:00:28,061 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/BookAppointment.js to ingest queue
+2025-09-08 13:00:28,061 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/LegalDocs.js from ingest queue
+2025-09-08 13:00:28,062 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SolutionStep.js to ingest queue
+2025-09-08 13:00:28,062 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.js from ingest queue
+2025-09-08 13:00:28,075 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.js
+2025-09-08 13:00:28,076 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,076 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,076 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.js
+2025-09-08 13:00:28,076 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/LegalDocs.js
+2025-09-08 13:00:28,086 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,086 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,086 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/LegalDocs.js
+2025-09-08 13:00:28,086 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.js to ingest queue
+2025-09-08 13:00:28,086 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md from ingest queue
+2025-09-08 13:00:28,089 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md
+2025-09-08 13:00:28,096 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,096 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,096 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md
+2025-09-08 13:00:28,106 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/LegalDocs.js to ingest queue
+2025-09-08 13:00:28,106 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json from ingest queue
+2025-09-08 13:00:28,107 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md to ingest queue
+2025-09-08 13:00:28,107 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt from ingest queue
+2025-09-08 13:00:28,110 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json
+2025-09-08 13:00:28,110 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,110 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,111 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json
+2025-09-08 13:00:28,111 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt
+2025-09-08 13:00:28,121 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,121 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,121 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt
+2025-09-08 13:00:28,131 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json to ingest queue
+2025-09-08 13:00:28,132 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/index.html from ingest queue
+2025-09-08 13:00:28,132 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt to ingest queue
+2025-09-08 13:00:28,132 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css from ingest queue
+2025-09-08 13:00:28,132 - Knowledge - INFO - Thread kw2 - File App.css - Remaining files in queue: 34
+2025-09-08 13:00:28,132 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css
+2025-09-08 13:00:28,133 - Knowledge - INFO - Fast-track processing for simple file: /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css
+2025-09-08 13:00:28,133 - Knowledge - INFO - done fast ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css
+2025-09-08 13:00:28,133 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css
+2025-09-08 13:00:28,133 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,133 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,133 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.css
+2025-09-08 13:00:28,137 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/index.html
+2025-09-08 13:00:28,146 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js from ingest queue
+2025-09-08 13:00:28,146 - Knowledge - INFO - Thread kw2 - File NotFound.js - Remaining files in queue: 33
+2025-09-08 13:00:28,146 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js
+2025-09-08 13:00:28,147 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,147 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,147 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/index.html
+2025-09-08 13:00:28,147 - Knowledge - INFO - Fast-track processing for simple file: /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js
+2025-09-08 13:00:28,147 - Knowledge - INFO - done fast ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js
+2025-09-08 13:00:28,157 - Knowledge - INFO - adding /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/index.html to ingest queue
+2025-09-08 13:00:28,157 - Knowledge - INFO - worker kw1 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Home.js from ingest queue
+2025-09-08 13:00:28,157 - Knowledge - INFO - Thread kw1 - File Home.js - Remaining files in queue: 33
+2025-09-08 13:00:28,157 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Home.js
+2025-09-08 13:00:28,169 - Knowledge - INFO - worker kw3 created with dedicated MongoDB connection (total: 3)
+2025-09-08 13:00:28,170 - Knowledge - INFO - knowledge worker kw3 start
+2025-09-08 13:00:28,170 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js
+2025-09-08 13:00:28,171 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,171 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,171 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/NotFound.js
+2025-09-08 13:00:28,184 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js from ingest queue
+2025-09-08 13:00:28,184 - Knowledge - INFO - Thread kw2 - File Legal.js - Remaining files in queue: 32
+2025-09-08 13:00:28,184 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js
+2025-09-08 13:00:28,185 - Knowledge - INFO - Fast-track processing for simple file: /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js
+2025-09-08 13:00:28,185 - Knowledge - INFO - done fast ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js
+2025-09-08 13:00:28,185 - Knowledge - INFO - worker kw3 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js from ingest queue
+2025-09-08 13:00:28,185 - Knowledge - INFO - Thread kw3 - File Appointment.js - Remaining files in queue: 31
+2025-09-08 13:00:28,185 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js
+2025-09-08 13:00:28,186 - Knowledge - INFO - Fast-track processing for simple file: /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js
+2025-09-08 13:00:28,186 - Knowledge - INFO - done fast ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js
+2025-09-08 13:00:28,201 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js
+2025-09-08 13:00:28,201 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,201 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,201 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Legal.js
+2025-09-08 13:00:28,223 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Scripts/reviews.js from ingest queue
+2025-09-08 13:00:28,223 - Knowledge - INFO - Thread kw2 - File reviews.js - Remaining files in queue: 30
+2025-09-08 13:00:28,223 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Scripts/reviews.js
+2025-09-08 13:00:28,234 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js
+2025-09-08 13:00:28,235 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:28,235 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:28,235 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Appointment.js
+2025-09-08 13:00:28,258 - Knowledge - INFO - worker kw3 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Doctors.css from ingest queue
+2025-09-08 13:00:28,258 - Knowledge - INFO - Thread kw3 - File Doctors.css - Remaining files in queue: 29
+2025-09-08 13:00:28,258 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Doctors.css
+2025-09-08 13:00:28,471 - Knowledge - INFO - worker kw4 created with dedicated MongoDB connection (total: 4)
+2025-09-08 13:00:28,471 - Knowledge - INFO - knowledge worker kw4 start
+2025-09-08 13:00:28,472 - Knowledge - INFO - worker kw4 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Reviews.css from ingest queue
+2025-09-08 13:00:28,472 - Knowledge - INFO - Thread kw4 - File Reviews.css - Remaining files in queue: 28
+2025-09-08 13:00:28,472 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Reviews.css
+2025-09-08 13:00:28,772 - Knowledge - INFO - worker kw5 created with dedicated MongoDB connection (total: 5)
+2025-09-08 13:00:28,772 - Knowledge - INFO - knowledge worker kw5 start
+2025-09-08 13:00:28,773 - Knowledge - INFO - worker kw5 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Navbar.css from ingest queue
+2025-09-08 13:00:28,773 - Knowledge - INFO - Thread kw5 - File Navbar.css - Remaining files in queue: 27
+2025-09-08 13:00:28,773 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Navbar.css
+2025-09-08 13:00:29,069 - Knowledge - INFO - worker kw6 created with dedicated MongoDB connection (total: 6)
+2025-09-08 13:00:29,070 - Knowledge - INFO - knowledge worker kw6 start
+2025-09-08 13:00:29,071 - Knowledge - INFO - worker kw6 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Hero.css from ingest queue
+2025-09-08 13:00:29,071 - Knowledge - INFO - Thread kw6 - File Hero.css - Remaining files in queue: 26
+2025-09-08 13:00:29,071 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Hero.css
+2025-09-08 13:00:29,371 - Knowledge - INFO - worker kw7 created with dedicated MongoDB connection (total: 7)
+2025-09-08 13:00:29,372 - Knowledge - INFO - knowledge worker kw7 start
+2025-09-08 13:00:29,372 - Knowledge - INFO - worker kw7 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/About.css from ingest queue
+2025-09-08 13:00:29,373 - Knowledge - INFO - Thread kw7 - File About.css - Remaining files in queue: 25
+2025-09-08 13:00:29,373 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/About.css
+2025-09-08 13:00:29,442 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Doctors.css
+2025-09-08 13:00:29,442 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Doctors.css
+2025-09-08 13:00:29,442 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:29,442 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:29,442 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Doctors.css
+2025-09-08 13:00:29,462 - Knowledge - INFO - worker kw3 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Info.css from ingest queue
+2025-09-08 13:00:29,462 - Knowledge - INFO - Thread kw3 - File Info.css - Remaining files in queue: 24
+2025-09-08 13:00:29,462 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Info.css
+2025-09-08 13:00:30,014 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Navbar.css
+2025-09-08 13:00:30,014 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Navbar.css
+2025-09-08 13:00:30,014 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:30,014 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:30,014 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Navbar.css
+2025-09-08 13:00:30,030 - Knowledge - INFO - worker kw5 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/AppointmentForm.css from ingest queue
+2025-09-08 13:00:30,030 - Knowledge - INFO - Thread kw5 - File AppointmentForm.css - Remaining files in queue: 23
+2025-09-08 13:00:30,031 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/AppointmentForm.css
+2025-09-08 13:00:30,233 - Knowledge - INFO - worker kw8 created with dedicated MongoDB connection (total: 8)
+2025-09-08 13:00:30,237 - Knowledge - INFO - knowledge worker kw8 start
+2025-09-08 13:00:30,242 - Knowledge - INFO - worker kw8 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Footer.css from ingest queue
+2025-09-08 13:00:30,242 - Knowledge - INFO - Thread kw8 - File Footer.css - Remaining files in queue: 22
+2025-09-08 13:00:30,242 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Footer.css
+2025-09-08 13:00:30,532 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Info.css
+2025-09-08 13:00:30,532 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Info.css
+2025-09-08 13:00:30,533 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:30,533 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:30,533 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Info.css
+2025-09-08 13:00:30,550 - Knowledge - INFO - worker kw3 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/BookAppointment.css from ingest queue
+2025-09-08 13:00:30,551 - Knowledge - INFO - Thread kw3 - File BookAppointment.css - Remaining files in queue: 21
+2025-09-08 13:00:30,551 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/BookAppointment.css
+2025-09-08 13:00:30,694 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/About.css
+2025-09-08 13:00:30,695 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/About.css
+2025-09-08 13:00:30,695 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:30,695 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:30,695 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/About.css
+2025-09-08 13:00:30,706 - Knowledge - INFO - worker kw7 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/LegalDocs.css from ingest queue
+2025-09-08 13:00:30,707 - Knowledge - INFO - Thread kw7 - File LegalDocs.css - Remaining files in queue: 20
+2025-09-08 13:00:30,707 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/LegalDocs.css
+2025-09-08 13:00:30,781 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Reviews.css
+2025-09-08 13:00:30,781 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Reviews.css
+2025-09-08 13:00:30,781 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:30,781 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:30,781 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Reviews.css
+2025-09-08 13:00:31,109 - Knowledge - INFO - worker kw9 created with dedicated MongoDB connection (total: 9)
+2025-09-08 13:00:31,109 - Knowledge - INFO - knowledge worker kw9 start
+2025-09-08 13:00:31,215 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/AppointmentForm.css
+2025-09-08 13:00:31,215 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/AppointmentForm.css
+2025-09-08 13:00:31,344 - Knowledge - INFO - persist search terms embedding for src/Styles/Reviews.css
+2025-09-08 13:00:31,344 - Knowledge - INFO - worker kw9 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js from ingest queue
+2025-09-08 13:00:31,344 - Knowledge - INFO - Thread kw9 - File index.js - Remaining files in queue: 19
+2025-09-08 13:00:31,344 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js
+2025-09-08 13:00:31,346 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:31,346 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:31,346 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/AppointmentForm.css
+2025-09-08 13:00:31,346 - Knowledge - INFO - worker kw4 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/AppointmentForm.js from ingest queue
+2025-09-08 13:00:31,346 - Knowledge - INFO - Thread kw4 - File AppointmentForm.js - Remaining files in queue: 18
+2025-09-08 13:00:31,347 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/AppointmentForm.js
+2025-09-08 13:00:31,347 - Knowledge - INFO - Fast-track processing for simple file: /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js
+2025-09-08 13:00:31,347 - Knowledge - INFO - done fast ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js
+2025-09-08 13:00:31,369 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Footer.css
+2025-09-08 13:00:31,369 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Footer.css
+2025-09-08 13:00:31,375 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js
+2025-09-08 13:00:31,393 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:31,394 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:31,394 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Footer.css
+2025-09-08 13:00:31,394 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:31,394 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:31,394 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/index.js
+2025-09-08 13:00:31,394 - Knowledge - INFO - worker kw5 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Doctors.js from ingest queue
+2025-09-08 13:00:31,394 - Knowledge - INFO - Thread kw5 - File Doctors.js - Remaining files in queue: 17
+2025-09-08 13:00:31,394 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Doctors.js
+2025-09-08 13:00:31,424 - Knowledge - INFO - worker kw10 created with dedicated MongoDB connection (total: 10)
+2025-09-08 13:00:31,424 - Knowledge - INFO - knowledge worker kw10 start
+2025-09-08 13:00:31,436 - Knowledge - INFO - worker kw8 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Footer.js from ingest queue
+2025-09-08 13:00:31,436 - Knowledge - INFO - Thread kw8 - File Footer.js - Remaining files in queue: 16
+2025-09-08 13:00:31,436 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Footer.js
+2025-09-08 13:00:31,437 - Knowledge - INFO - worker kw10 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Navbar.js from ingest queue
+2025-09-08 13:00:31,437 - Knowledge - INFO - Thread kw10 - File Navbar.js - Remaining files in queue: 15
+2025-09-08 13:00:31,437 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Navbar.js
+2025-09-08 13:00:31,438 - Knowledge - INFO - worker kw9 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Hero.js from ingest queue
+2025-09-08 13:00:31,438 - Knowledge - INFO - Thread kw9 - File Hero.js - Remaining files in queue: 14
+2025-09-08 13:00:31,438 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Hero.js
+2025-09-08 13:00:31,544 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Hero.css
+2025-09-08 13:00:31,544 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Hero.css
+2025-09-08 13:00:31,544 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:31,544 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:31,544 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/Hero.css
+2025-09-08 13:00:31,568 - Knowledge - INFO - worker kw6 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/DoctorCard.js from ingest queue
+2025-09-08 13:00:31,568 - Knowledge - INFO - Thread kw6 - File DoctorCard.js - Remaining files in queue: 13
+2025-09-08 13:00:31,568 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/DoctorCard.js
+2025-09-08 13:00:31,600 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/BookAppointment.css
+2025-09-08 13:00:31,600 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/BookAppointment.css
+2025-09-08 13:00:31,600 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:31,600 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:31,600 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/BookAppointment.css
+2025-09-08 13:00:31,628 - Knowledge - INFO - worker kw3 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Info.js from ingest queue
+2025-09-08 13:00:31,628 - Knowledge - INFO - Thread kw3 - File Info.js - Remaining files in queue: 12
+2025-09-08 13:00:31,628 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Info.js
+2025-09-08 13:00:31,734 - Knowledge - INFO - worker kw11 created with dedicated MongoDB connection (total: 11)
+2025-09-08 13:00:31,734 - Knowledge - INFO - knowledge worker kw11 start
+2025-09-08 13:00:31,735 - Knowledge - INFO - worker kw11 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/About.js from ingest queue
+2025-09-08 13:00:31,735 - Knowledge - INFO - Thread kw11 - File About.js - Remaining files in queue: 11
+2025-09-08 13:00:31,735 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/About.js
+2025-09-08 13:00:32,046 - Knowledge - INFO - worker kw12 created with dedicated MongoDB connection (total: 12)
+2025-09-08 13:00:32,046 - Knowledge - INFO - knowledge worker kw12 start
+2025-09-08 13:00:32,047 - Knowledge - INFO - worker kw12 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js from ingest queue
+2025-09-08 13:00:32,048 - Knowledge - INFO - Thread kw12 - File InformationCard.js - Remaining files in queue: 10
+2025-09-08 13:00:32,048 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js
+2025-09-08 13:00:32,048 - Knowledge - INFO - Fast-track processing for simple file: /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js
+2025-09-08 13:00:32,048 - Knowledge - INFO - done fast ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js
+2025-09-08 13:00:32,069 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js
+2025-09-08 13:00:32,069 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:32,069 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:32,069 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/InformationCard.js
+2025-09-08 13:00:32,098 - Knowledge - INFO - worker kw12 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Reviews.js from ingest queue
+2025-09-08 13:00:32,099 - Knowledge - INFO - Thread kw12 - File Reviews.js - Remaining files in queue: 9
+2025-09-08 13:00:32,099 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Reviews.js
+2025-09-08 13:00:32,205 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/LegalDocs.css
+2025-09-08 13:00:32,206 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/LegalDocs.css
+2025-09-08 13:00:32,206 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:32,206 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:32,206 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Styles/LegalDocs.css
+2025-09-08 13:00:32,434 - Knowledge - INFO - worker kw13 created with dedicated MongoDB connection (total: 13)
+2025-09-08 13:00:32,459 - Knowledge - INFO - knowledge worker kw13 start
+2025-09-08 13:00:32,467 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Scripts/reviews.js
+2025-09-08 13:00:32,630 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Scripts/reviews.js
+2025-09-08 13:00:32,688 - Knowledge - INFO - worker kw13 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SubscribeNewsletter.js from ingest queue
+2025-09-08 13:00:32,688 - Knowledge - INFO - Thread kw13 - File SubscribeNewsletter.js - Remaining files in queue: 8
+2025-09-08 13:00:32,688 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SubscribeNewsletter.js
+2025-09-08 13:00:32,693 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:32,693 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:32,693 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Scripts/reviews.js
+2025-09-08 13:00:32,722 - Knowledge - INFO - worker kw7 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/BookAppointment.js from ingest queue
+2025-09-08 13:00:32,722 - Knowledge - INFO - Thread kw7 - File BookAppointment.js - Remaining files in queue: 7
+2025-09-08 13:00:32,722 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/BookAppointment.js
+2025-09-08 13:00:32,886 - Knowledge - INFO - worker kw14 created with dedicated MongoDB connection (total: 14)
+2025-09-08 13:00:32,891 - Knowledge - INFO - knowledge worker kw14 start
+2025-09-08 13:00:33,585 - Knowledge - INFO - persist search terms embedding for src/Scripts/reviews.js
+2025-09-08 13:00:33,586 - Knowledge - INFO - worker kw14 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SolutionStep.js from ingest queue
+2025-09-08 13:00:33,586 - Knowledge - INFO - Thread kw14 - File SolutionStep.js - Remaining files in queue: 6
+2025-09-08 13:00:33,586 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SolutionStep.js
+2025-09-08 13:00:33,586 - Knowledge - INFO - worker kw2 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.js from ingest queue
+2025-09-08 13:00:33,586 - Knowledge - INFO - Thread kw2 - File App.js - Remaining files in queue: 5
+2025-09-08 13:00:33,586 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.js
+2025-09-08 13:00:33,750 - Knowledge - INFO - worker kw15 created with dedicated MongoDB connection (total: 15)
+2025-09-08 13:00:33,750 - Knowledge - INFO - knowledge worker kw15 start
+2025-09-08 13:00:33,756 - Knowledge - INFO - worker kw15 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/LegalDocs.js from ingest queue
+2025-09-08 13:00:33,756 - Knowledge - INFO - Thread kw15 - File LegalDocs.js - Remaining files in queue: 4
+2025-09-08 13:00:33,757 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/LegalDocs.js
+2025-09-08 13:00:34,068 - Knowledge - INFO - worker kw16 created with dedicated MongoDB connection (total: 16)
+2025-09-08 13:00:34,069 - Knowledge - INFO - knowledge worker kw16 start
+2025-09-08 13:00:34,078 - Knowledge - INFO - worker kw16 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md from ingest queue
+2025-09-08 13:00:34,078 - Knowledge - INFO - Thread kw16 - File README.md - Remaining files in queue: 3
+2025-09-08 13:00:34,078 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md
+2025-09-08 13:00:34,093 - Knowledge - INFO - Fast-track processing for simple file: /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md
+2025-09-08 13:00:34,093 - Knowledge - INFO - done fast ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md
+2025-09-08 13:00:34,093 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md
+2025-09-08 13:00:34,094 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:34,094 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:34,094 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/README.md
+2025-09-08 13:00:34,158 - Knowledge - INFO - worker kw16 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json from ingest queue
+2025-09-08 13:00:34,158 - Knowledge - INFO - Thread kw16 - File package.json - Remaining files in queue: 2
+2025-09-08 13:00:34,158 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json
+2025-09-08 13:00:34,175 - Knowledge - INFO - Fast-track processing for simple file: /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json
+2025-09-08 13:00:34,175 - Knowledge - INFO - done fast ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json
+2025-09-08 13:00:34,175 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json
+2025-09-08 13:00:34,175 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:34,175 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:34,175 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/package.json
+2025-09-08 13:00:34,290 - Knowledge - INFO - worker kw16 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt from ingest queue
+2025-09-08 13:00:34,290 - Knowledge - INFO - Thread kw16 - File robots.txt - Remaining files in queue: 1
+2025-09-08 13:00:34,291 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt
+2025-09-08 13:00:34,293 - Knowledge - INFO - Fast-track processing for simple file: /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt
+2025-09-08 13:00:34,293 - Knowledge - INFO - done fast ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt
+2025-09-08 13:00:34,293 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt
+2025-09-08 13:00:34,294 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:34,294 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:34,294 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/robots.txt
+2025-09-08 13:00:34,382 - Knowledge - INFO - worker kw16 pull /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/index.html from ingest queue
+2025-09-08 13:00:34,382 - Knowledge - INFO - Thread kw16 - File index.html - Remaining files in queue: 0
+2025-09-08 13:00:34,382 - Knowledge - INFO - start ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/index.html
+2025-09-08 13:00:34,399 - Knowledge - INFO - worker kw17 created with dedicated MongoDB connection (total: 17)
+2025-09-08 13:00:34,400 - Knowledge - INFO - knowledge worker kw17 start
+2025-09-08 13:00:34,783 - Knowledge - INFO - worker kw18 created with dedicated MongoDB connection (total: 18)
+2025-09-08 13:00:34,784 - Knowledge - INFO - knowledge worker kw18 start
+2025-09-08 13:00:35,637 - Knowledge - INFO - worker kw19 created with dedicated MongoDB connection (total: 19)
+2025-09-08 13:00:35,637 - Knowledge - INFO - knowledge worker kw19 start
+2025-09-08 13:00:35,971 - Knowledge - INFO - worker kw20 created with dedicated MongoDB connection (total: 20)
+2025-09-08 13:00:35,971 - Knowledge - INFO - knowledge worker kw20 start
+2025-09-08 13:00:36,301 - Knowledge - WARNING - High connection count: 21 connections active
+2025-09-08 13:00:36,301 - Knowledge - INFO - worker kw21 created with dedicated MongoDB connection (total: 21)
+2025-09-08 13:00:36,301 - Knowledge - INFO - knowledge worker kw21 start
+2025-09-08 13:00:36,620 - Knowledge - WARNING - High connection count: 22 connections active
+2025-09-08 13:00:36,620 - Knowledge - INFO - worker kw22 created with dedicated MongoDB connection (total: 22)
+2025-09-08 13:00:36,621 - Knowledge - INFO - knowledge worker kw22 start
+2025-09-08 13:00:36,930 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Info.js
+2025-09-08 13:00:36,961 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Info.js
+2025-09-08 13:00:36,974 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:36,974 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:36,974 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Info.js
+2025-09-08 13:00:37,134 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/index.html
+2025-09-08 13:00:37,134 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/index.html
+2025-09-08 13:00:37,233 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/AppointmentForm.js
+2025-09-08 13:00:37,259 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/DoctorCard.js
+2025-09-08 13:00:37,276 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/AppointmentForm.js
+2025-09-08 13:00:37,291 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/DoctorCard.js
+2025-09-08 13:00:37,432 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Footer.js
+2025-09-08 13:00:37,466 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/About.js
+2025-09-08 13:00:37,469 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Footer.js
+2025-09-08 13:00:37,497 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/About.js
+2025-09-08 13:00:37,536 - Knowledge - INFO - persist search terms embedding for src/Components/Info.js
+2025-09-08 13:00:37,540 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:37,540 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:37,540 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/AppointmentForm.js
+2025-09-08 13:00:37,542 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:37,542 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:37,542 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Footer.js
+2025-09-08 13:00:37,542 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:37,542 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:37,542 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/About.js
+2025-09-08 13:00:37,546 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:37,546 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:37,546 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/DoctorCard.js
+2025-09-08 13:00:38,143 - Knowledge - INFO - persist search terms embedding for src/Components/Footer.js
+2025-09-08 13:00:38,383 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Doctors.js
+2025-09-08 13:00:38,420 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Doctors.js
+2025-09-08 13:00:38,811 - Knowledge - INFO - persist search terms embedding for src/Components/About.js
+2025-09-08 13:00:39,206 - Knowledge - WARNING - High connection count: 23 connections active
+2025-09-08 13:00:39,206 - Knowledge - INFO - worker kw23 created with dedicated MongoDB connection (total: 23)
+2025-09-08 13:00:39,206 - Knowledge - INFO - knowledge worker kw23 start
+2025-09-08 13:00:39,246 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Navbar.js
+2025-09-08 13:00:39,296 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Navbar.js
+2025-09-08 13:00:39,369 - Knowledge - INFO - persist search terms embedding for src/Components/AppointmentForm.js
+2025-09-08 13:00:39,556 - Knowledge - WARNING - High connection count: 24 connections active
+2025-09-08 13:00:39,556 - Knowledge - INFO - worker kw24 created with dedicated MongoDB connection (total: 24)
+2025-09-08 13:00:39,557 - Knowledge - INFO - knowledge worker kw24 start
+2025-09-08 13:00:39,686 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Home.js
+2025-09-08 13:00:39,718 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Home.js
+2025-09-08 13:00:39,754 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Reviews.js
+2025-09-08 13:00:39,838 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Reviews.js
+2025-09-08 13:00:39,845 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/BookAppointment.js
+2025-09-08 13:00:39,897 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/BookAppointment.js
+2025-09-08 13:00:39,962 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SolutionStep.js
+2025-09-08 13:00:39,992 - Knowledge - INFO - persist search terms embedding for src/Components/DoctorCard.js
+2025-09-08 13:00:39,993 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SolutionStep.js
+2025-09-08 13:00:39,994 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:39,994 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:39,994 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Doctors.js
+2025-09-08 13:00:40,019 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:40,019 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:40,020 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Pages/Home.js
+2025-09-08 13:00:40,023 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:40,023 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:40,023 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/BookAppointment.js
+2025-09-08 13:00:40,034 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:40,034 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:40,034 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SolutionStep.js
+2025-09-08 13:00:40,035 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:40,035 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:40,035 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/public/index.html
+2025-09-08 13:00:40,049 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:40,049 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:40,049 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Navbar.js
+2025-09-08 13:00:40,226 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/LegalDocs.js
+2025-09-08 13:00:40,287 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/LegalDocs.js
+2025-09-08 13:00:40,424 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SubscribeNewsletter.js
+2025-09-08 13:00:40,470 - Knowledge - WARNING - High connection count: 25 connections active
+2025-09-08 13:00:40,470 - Knowledge - INFO - worker kw25 created with dedicated MongoDB connection (total: 25)
+2025-09-08 13:00:40,470 - Knowledge - INFO - knowledge worker kw25 start
+2025-09-08 13:00:40,485 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SubscribeNewsletter.js
+2025-09-08 13:00:40,505 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.js
+2025-09-08 13:00:40,574 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.js
+2025-09-08 13:00:40,611 - Knowledge - INFO - done ingest for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Hero.js
+2025-09-08 13:00:40,637 - Knowledge - INFO - process ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Hero.js
+2025-09-08 13:00:40,702 - Knowledge - INFO - persist search terms embedding for src/Pages/Home.js
+2025-09-08 13:00:41,149 - Knowledge - INFO - persist search terms embedding for src/Components/BookAppointment.js
+2025-09-08 13:00:43,884 - Knowledge - WARNING - High connection count: 26 connections active
+2025-09-08 13:00:43,884 - Knowledge - INFO - worker kw26 created with dedicated MongoDB connection (total: 26)
+2025-09-08 13:00:43,885 - Knowledge - INFO - knowledge worker kw26 start
+2025-09-08 13:00:44,194 - Knowledge - WARNING - High connection count: 27 connections active
+2025-09-08 13:00:44,195 - Knowledge - INFO - worker kw27 created with dedicated MongoDB connection (total: 27)
+2025-09-08 13:00:44,195 - Knowledge - INFO - knowledge worker kw27 start
+2025-09-08 13:00:44,358 - Knowledge - INFO - persist search terms embedding for src/Components/Navbar.js
+2025-09-08 13:00:44,359 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:44,359 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:44,359 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/SubscribeNewsletter.js
+2025-09-08 13:00:44,360 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:44,360 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:44,360 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/LegalDocs.js
+2025-09-08 13:00:44,505 - Knowledge - WARNING - High connection count: 28 connections active
+2025-09-08 13:00:44,506 - Knowledge - INFO - worker kw28 created with dedicated MongoDB connection (total: 28)
+2025-09-08 13:00:44,506 - Knowledge - INFO - knowledge worker kw28 start
+2025-09-08 13:00:44,727 - Knowledge - INFO - persist search terms embedding for src/Components/Doctors.js
+2025-09-08 13:00:44,727 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:44,728 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:44,728 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Hero.js
+2025-09-08 13:00:44,729 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:44,729 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:44,729 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/App.js
+2025-09-08 13:00:44,817 - Knowledge - WARNING - High connection count: 29 connections active
+2025-09-08 13:00:44,817 - Knowledge - INFO - worker kw29 created with dedicated MongoDB connection (total: 29)
+2025-09-08 13:00:44,818 - Knowledge - INFO - knowledge worker kw29 start
+2025-09-08 13:00:45,134 - Knowledge - WARNING - High connection count: 30 connections active
+2025-09-08 13:00:45,135 - Knowledge - INFO - worker kw30 created with dedicated MongoDB connection (total: 30)
+2025-09-08 13:00:45,135 - Knowledge - INFO - knowledge worker kw30 start
+2025-09-08 13:00:45,165 - Knowledge - INFO - persist search terms embedding for src/Components/SubscribeNewsletter.js
+2025-09-08 13:00:45,509 - Knowledge - INFO - persist search terms embedding for src/Components/LegalDocs.js
+2025-09-08 13:00:45,878 - Knowledge - INFO - persist search terms embedding for src/Components/SolutionStep.js
+2025-09-08 13:00:46,279 - Knowledge - INFO - persist search terms embedding for src/Components/Hero.js
+2025-09-08 13:00:46,826 - Knowledge - INFO - persist search terms embedding for src/App.js
+2025-09-08 13:00:46,827 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/Health-Plus-651587.git:kavia-main
+2025-09-08 13:00:46,827 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x73df74033dd0>
+2025-09-08 13:00:46,828 - Knowledge - INFO - persist ingested knowledge for /home/prasanth/projects/kavia/graphnode-backend-api/data/T0005/651587/b3973f5/Health-Plus-651587/src/Components/Reviews.js
+2025-09-08 13:00:47,178 - Knowledge - INFO - persist search terms embedding for src/Components/Reviews.js
+2025-09-08 13:00:47,188 - Knowledge - INFO - Knowledge creation complete
+2025-09-08 13:00:48,386 - Knowledge - INFO - Updating org costs, total cost: 0.0070332
+2025-09-08 13:00:54,971 - Knowledge - INFO - Saving knowledge to Redis...
+2025-09-08 13:00:54,976 - Knowledge - INFO - Knowledge saved to Redis successfully
